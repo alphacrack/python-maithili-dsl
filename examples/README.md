@@ -54,6 +54,17 @@ multiplication table.
   भाग का परिणाम: 2.0
   ```
 
+## `compare.dmai`
+
+Compares each number in a list with 5 using `यदि` (if), `नहि त यदि` (elif)
+and `नहि त` (else).
+
+```text
+4 < 5
+5 == 5
+6 > 5
+```
+
 ## `shopping_list.dmai`
 
 Builds a list, appends/removes items, iterates, and computes a sum and average.

@@ -70,6 +70,20 @@ def test_if_else_bool_none():
     assert "x = False" in out
 
 
+def test_if_elif_else_transpiles():
+    src = (
+        "यदि क < ५:\n"
+        "    x = १\n"
+        "नहि त यदि क > ५:\n"
+        "    x = २\n"
+        "नहि त:\n"
+        "    x = ३\n"
+    )
+    out = transpile_maithili_code(src)
+    assert "elif क > 5:" in out
+    ast.parse(out)
+
+
 def test_import_from_as():
     src = "सँ गणित आयात sqrt स्वरूपे s\n"
     out = transpile_maithili_code(src)

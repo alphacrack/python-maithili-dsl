@@ -1,5 +1,7 @@
 DEVNAGIRI_KEYWORD_MAP = {
     "कार्य": "def",
+    # Match the full phrase before either of its shorter keywords.
+    "नहि त यदि": "elif",
     "यदि": "if",
     "नहि त": "else",
     "प्रत्येक": "for",
