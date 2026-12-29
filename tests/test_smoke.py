@@ -21,6 +21,7 @@ EXPECTED_OK = {
     # Devanagari numerals get converted to ASCII even inside string
     # literals (documented behavior of the numeral pre-pass).
     "calculator.dmai": ["जोड़ का परिणाम: 15", "5 × 1 = 5", "5 × 10 = 50"],
+    "compare.dmai": ["4 < 5\n5 == 5\n6 > 5"],
     "shopping_list.dmai": ["दूध", "रोटी", "कुल वस्तु: 4"],
 }
 

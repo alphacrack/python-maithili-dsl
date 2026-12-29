@@ -22,6 +22,16 @@ def test_empty_code_has_no_errors():
     assert lint_maithili_code("") == []
 
 
+def test_elif_clause_passes():
+    code = (
+        "यदि क < ५:\n"
+        "    छपाउ(१)\n"
+        "नहि त यदि क > ५:\n"
+        "    छपाउ(२)\n"
+    )
+    assert lint_maithili_code(code) == []
+
+
 def test_simple_function_with_usage_passes():
     code = (
         "कार्य नमस्कार():\n"
